@@ -1,1 +1,0 @@
-C'est une section pour décrire une technologie au sens large. C'est un moyen simple de retrouver de l'information.
