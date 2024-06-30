@@ -6,4 +6,8 @@ https://www.pololu.com/product/4035
 
 ![image](https://github.com/Eagletech-robotic/documentation/assets/5514486/6cd4c193-c43f-41be-9b63-688b1ac60e7a)
 
-On peut ajouter CS sur une pin pour avoir le courant utilisé par le moteur.
+On peut ajouter CS sur une pin pour avoir le courant utilisé par le moteur. C'est à mettre sur une entrée analogique.
+
+La pin /Fault peut être connecté à une led + résistance à la place de la masse, pour indiquer une mise en protection.
+
+On utilise la carte dans son mode le plus simple sans "coast" qui permet de mettre le robot en roue libre. 
