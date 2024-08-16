@@ -19,3 +19,9 @@ Niveau architecture, on a un seul thread à 100 hz ou plus bas. (250khz ?)
 - écriture des effecteurs (contrôle des PWM, des IO)
  - fréquence 50khz
  - 
+
+API hardware à 2 connecteur possible l'arduino et le PMOD
+- arduino (ARD)
+ - PWM : PA7 PA2 PA15 PB1 PB4 PB0
+ - counter : PA7 PA2 PA15 PB1 PB4 PA3 PB0
+ - pwm moteur PA2 PA15 : tim2
