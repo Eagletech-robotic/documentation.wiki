@@ -17,3 +17,5 @@ Niveau architecture, on a un seul thread à 100 hz ou plus bas. (250khz ?)
 - lecture des capteurs (compteurs, ...)
 - traitement (pid,...)
 - écriture des effecteurs (contrôle des PWM, des IO)
+ - fréquence 50khz
+ - 
