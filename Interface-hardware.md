@@ -47,13 +47,13 @@ up/down counting only in 1 2 3 4 5 8
 | PB9 ||||TIM4_CH4|||||||TIM17_CH1|||
 | PA5 ||TIM2_CTIM1_H1 ETR||||||TIM8_CH1N|||||LPTIM2_ETR|
 | PA6 |TIM1_BKIN BKIN_COMP2||TIM3_CH1|||||TIM8_BKIN BKIN_COMP2||TIM16_CH1
-| PA7 |
-| PA2 |
-| PA15 |
-| PB2 |
-| PA4 |
-| PB1 |
-| PB4 |
+| PA7 |TIM1_CH1N||TIM3_CH2|||||TIM8_CH1N|||TIM17_CH1|
+| PA2 ||TIM2_CH3|||TIM5_CH3||||TIM15_CH1|
+| PA15 ||TIM2_CH1 ETR|
+| PB2 ||||||||||||LPTIM1_OUT||
+| PA4 |||||||||||||LPTIM2_OUT|
+| PB1 |TIM1_CH3N||TIM3_CH4|||||TIM8_CH3N|
+| PB4 |||TIM3_CH1||||||||TIM17_BKIN|
 | PA3 |
 | PB0 |
 | PD14 |
