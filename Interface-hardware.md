@@ -54,8 +54,8 @@ up/down counting only in 1 2 3 4 5 8
 | PA4 |||||||||||||LPTIM2_OUT|
 | PB1 |TIM1_CH3N||TIM3_CH4|||||TIM8_CH3N|
 | PB4 |||TIM3_CH1||||||||TIM17_BKIN|
-| PA3 |
-| PB0 |
+| PA3 ||TIM2_CH4|||TIM5_CH4||||TIM15_CH2|
+| PB0 |TIM1_CH2N||TIM3_CH3|||||TIM8_CH2N|
 | PD14 |
 | PA0 |
 | PA1 |||||||||||||
