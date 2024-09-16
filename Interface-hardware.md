@@ -43,8 +43,8 @@ up/down counting only in 1 2 3 4 5 8
 | PC2 ||||||||||||LPTIM1_IN2||
 | PC1 ||||||||||||LPTIM1_OUT||
 | PC0 ||||||||||||LPTIM1_IN1|LPTIM2_IN1|
-| PB8 ||||TIM4_CH3||||||TIM16_CH1||||
-| PB9 ||||TIM4_CH4|||||||TIM17_CH1|||
+| PB8 ||||**TIM4_CH3**||||||TIM16_CH1||||
+| PB9 ||||**TIM4_CH4**|||||||TIM17_CH1|||
 | PA5 ||TIM2_CH1 ETR||||||TIM8_CH1N|||||LPTIM2_ETR|
 | PA6 |TIM1_BKIN BKIN_COMP2||TIM3_CH1|||||TIM8_BKIN BKIN_COMP2||TIM16_CH1
 | PA7 |TIM1_CH1N||TIM3_CH2|||||TIM8_CH1N|||TIM17_CH1|
