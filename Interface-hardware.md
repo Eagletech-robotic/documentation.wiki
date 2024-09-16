@@ -57,5 +57,5 @@ up/down counting only in 1 2 3 4 5 8
 | PA3 ||TIM2_CH4|||**TIM5_CH4**||||TIM15_CH2|
 | PB0 |TIM1_CH2N||**TIM3_CH3**|||||TIM8_CH2N|
 | PD14 ||||TIM4_CH3|
-| PA0 ||TIM2_ETR||||TIM5_CH1||TIM8_ETR|
+| PA0 ||TIM2_ETR|||TIM5_CH1||TIM8_ETR|
 | PA1 ||TIM2_CH2|||TIM5_CH2||||TIM15_CH1N||||
