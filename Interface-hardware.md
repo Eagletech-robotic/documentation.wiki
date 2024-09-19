@@ -1,6 +1,6 @@
-| Connector| Pin number | Pin name | arduino name | STM32 pin | Function | Robot |
-| -------- | ------- | -------- | ------- | -------- | ------- |------- |
-| CN2  | 1 | E5V | | - |
+| Connector| Pin number | Pin name | arduino name | STM32 pin | Function v0| Robot v0| Function v1| Robot v1| 
+| -------- | -------    | -------- | -------      | --------  | -------    | ------- | -------    | ------- |
+| CN2      | 1          | E5V      |              | - |
 |  | 2 | IOREF | | - |
 |  | 3 | NRST | STM_NRST | NRST | Reset |
 |  | 4 |  |  | - |  |
@@ -8,27 +8,27 @@
 |  | 6 | GND | - |  | 
 |  | 7 | GND | - |  | 
 |  | 8 | VIN | - |  | Power Input
-| CN4 | 1 | A0 | A0 | PC5 |  | 
-| | 2 | A1 | A1 | PC4 | 
-| | 3 | A2 | A2 | PC3 | 
-| | 4 | A3 | A3 | PC2 | 
-| | 5 | A4 | A4 | PC1 | 
-| | 6 | A5 | A5 | PC0 | 
-| CN1| 10 | | D15 | PB8 | I2C1_SCL 
-|  | 9 | | D14 | PB9 | I2C1_SDA
+| CN4 | 1 | A0 | A0-ADC | PC5 |  | 
+| | 2 | A1 | A1-ADC | PC4 | 
+| | 3 | A2 | A2-ADC | PC3 | 
+| | 4 | A3 | A3-ADC | PC2 | 
+| | 5 | A4 | A4-ADC | PC1 | 
+| | 6 | A5 | A5-ADC | PC0 | 
+| CN1| 10 | | D15-I2C1_SCL | PB8 | I2C1_SCL 
+|  | 9 | | D14-I2C1_SDA | PB9 | I2C1_SDA
 |  | 8 | AVDD |  |  |
 | | 7 | GND |  |  |
-| | 6 | | D13 | PA5 |
-| | 5 | | D12 | PA6 |
-| | 4 | | D11 | PA7 |
-| | 3 | | D10 | PA2 | TIM2_CH3 | PWM moteur?
+| | 6 | | D13 | PA5 | | |
+| | 5 | | D12 | PA6 | | | TIM16_CH1 | PWM1 |
+| | 4 | | D11 | PA7 | | | TIM17_CH1 | PWM2 |
+| | 3 | | D10 | PA2 | TIM2_CH3 | PWM moteur? | TIM5_CH3 | encoder1_1
 | | 2 | | D9 | PA15 | TIM2_CH1 | PWM moteur?
-| | 1 | | D8 | PB2 | output | sens moteur?
-| CN3| 8 | | D7 | PA4 | output | sens moteur?
-| | 7 | | D6 | PB1 |
+| | 1 | | D8 | PB2 | output | sens moteur? | output | sens moteur1
+| CN3| 8 | | D7 | PA4 | output | sens moteur? | output | sens moteur2
+| | 7 | | D6 | PB1 | | | TIM3_CH4 | encoder2_2
 | | 6 | | D5 | PB4 |
-| | 5 | | D4 | PA3 | TIM5_CH4 | encoder1 moteur?
-| | 4 | | D3 | PB0 |
+| | 5 | | D4 | PA3 |  |  | TIM5_CH4 | encoder1_2
+| | 4 | | D3 | PB0 |  |  | TIM3_CH3 | encoder2_1
 | | 3 | | D2 | PD14 |
 | | 2 | TX / D1 | ARD.D1-UART4_TX | PA0 | UART4_TX
 | | 1 | RX / D0 | ARD.D1-UART4_RX | PA1 | UART4_RX
@@ -57,5 +57,5 @@ up/down counting only in 1 2 3 4 5 8
 | PA3 ||TIM2_CH4|||**TIM5_CH4**||||TIM15_CH2|
 | PB0 |TIM1_CH2N||**TIM3_CH3**|||||TIM8_CH2N|
 | PD14 ||||TIM4_CH3|
-| PA0 ||TIM2_ETR|||TIM5_CH1||TIM8_ETR|
+| PA0 ||TIM2_ETR|||TIM5_CH1|||TIM8_ETR|
 | PA1 ||TIM2_CH2|||TIM5_CH2||||TIM15_CH1N||||
