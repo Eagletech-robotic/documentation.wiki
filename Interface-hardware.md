@@ -8,7 +8,7 @@
 |  | 6 | GND | - |  | 
 |  | 7 | GND | - |  | 
 |  | 8 | VIN | - |  | Power Input
-| CN4 | 1 | A0 | A0-ADC | PC5 |  | 
+| CN4 | 1 | A0 | A0-ADC | PC5 |  || input | jack
 | | 2 | A1 | A1-ADC | PC4 | 
 | | 3 | A2 | A2-ADC | PC3 | 
 | | 4 | A3 | A3-ADC | PC2 | 
