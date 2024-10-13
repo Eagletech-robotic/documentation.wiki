@@ -19,8 +19,8 @@
 |  | 8 | AVDD |  |  |
 | | 7 | GND |  |  |
 | | 6 | | D13 | PA5 | | |
-| | 5 | | D12 | PA6 | | | TIM16_CH1 | PWM1 | TIM3_CH1 | encoder1_1
-| | 4 | | D11 | PA7 | | | TIM17_CH1 | PWM2 | TIM3_CH2 | encoder1_2
+| | 5 | | D12 | PA6 | | | TIM16_CH1 | PWM1 | TIM3_CH1 | encoder2_1
+| | 4 | | D11 | PA7 | | | TIM17_CH1 | PWM2 | TIM3_CH2 | encoder2_2
 | | 3 | | D10 | PA2 | TIM2_CH3 | PWM moteur? | TIM5_CH3 | encoder1_1 | TIM2_CH3 | PWM2
 | | 2 | | D9 | PA15 | TIM2_CH1 | PWM moteur? ||| TIM2_CH1 | PWM1
 | | 1 | | D8 | PB2 | output | sens moteur? | output | sens moteur1 | output | sens moteur1
@@ -30,8 +30,8 @@
 | | 5 | | D4 | PA3 |  |  | TIM5_CH4 | encoder1_2
 | | 4 | | D3 | PB0 |  |  | TIM3_CH3 | encoder2_1
 | | 3 | | D2 | PD14 |
-| | 2 | TX / D1 | ARD.D1-UART4_TX | PA0 | UART4_TX |||| TIM5_CH1 | encoder2_1
-| | 1 | RX / D0 | ARD.D1-UART4_RX | PA1 | UART4_RX |||| TIM5_CH2 | encoder2_2
+| | 2 | TX / D1 | ARD.D1-UART4_TX | PA0 | UART4_TX |||| TIM5_CH1 | encoder1_1
+| | 1 | RX / D0 | ARD.D1-UART4_RX | PA1 | UART4_RX |||| TIM5_CH2 | encoder1_2
 
 up/down counting only in 1 2 3 4 5 8 on channel 1&2
 
