@@ -4,6 +4,8 @@ Il s'agit du type de moteur de la plateforme.
 * avec un réducteur PLG32 88856 01106 de reduction de 36 
 * et des codeuses HED_5540 A02 (500 impulsions par tour).
 
+On a donc 18 000 impulsions par tour de roue minimum (x2 ou x4 selon la configuration du compteur quadratic du STM32).
+
 ![image](https://github.com/Eagletech-robotic/documentation/assets/5514486/de96469d-894b-4547-bb1a-33f4a617acff)
 
 
