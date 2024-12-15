@@ -5,6 +5,8 @@ Il s'agit du type de moteur de la plateforme.
 * et des codeuses HED_5540 A02 (500 impulsions par tour).
 
 On a donc 18 000 impulsions par tour de roue minimum (x1 ou x4 selon la configuration du compteur quadratic du STM32, on est en x4 de base).
+* on a donc 72 000 impulsions par tour de roue.
+* La route fait 6.5 cm rayon ?
 
 ![image](https://github.com/Eagletech-robotic/documentation/assets/5514486/de96469d-894b-4547-bb1a-33f4a617acff)
 
