@@ -24,8 +24,8 @@
 |          | 4          | A3       | A3-ADC       | PC2       | ADC            |          |
 |          | 5          | A4       | A4-ADC       | PC1       | ADC/**LPUART1_TX** | BT-serial  |
 |          | 6          | A5       | A5-ADC       | PC0       | ADC/**LPUART1_RX** | BT-serial  |
-| CN1      | 10         |          | D15-I2C1_SCL | PB8       | I2C1_SCL       |          |
-|          | 9          |          | D14-I2C1_SDA | PB9       | I2C1_SDA       |          |
+| CN1      | 10         |          | D15-I2C1_SCL | PB8       | I2C1_SCL       | PWM         |
+|          | 9          |          | D14-I2C1_SDA | PB9       | I2C1_SDA       | PWM         |
 |          | 8          | AVDD     |              |           |                |          |
 |          | 7          | GND      |              |           |                |          |
 |          | 6          |          | D13          | PA5       | ADC/DAC        |          |
@@ -37,9 +37,9 @@
 | CN3      | 8          |          | D7           | PA4       | output         | sens moteur2
 |          | 7          |          | D6           | PB1       |                |          |
 |          | 6          |          | D5           | PB4       |                |          |
-|          | 5          |          | D4           | PA3       | USART2_RX      |          |
+|          | 5          |          | D4           | PA3       | USART2_RX      | PWM      |
 |          | 4          |          | D3           | PB0       | ADC            |          |
-|          | 3          |          | D2           | PD14      |                |          |
+|          | 3          |          | D2           | PD14      |                | PWM      |
 |          | 2          | TX / D1  |ARD.D1-UART4_TX| PA0      | TIM5_CH1       | encoder1_1
 |          | 1          | RX / D0  |ARD.D1-UART4_RX| PA1      | TIM5_CH2       | encoder1_2
 | CN9 USB  | 1          | PA9      | -            | PA9       | **USART1_TX**  |
