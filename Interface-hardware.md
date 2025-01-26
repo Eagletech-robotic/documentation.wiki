@@ -18,12 +18,12 @@
 |          | 6          | GND      | -            |           |                |          |
 |          | 7          | GND      | -            |           |                |          |
 |          | 8          | VIN      | -            |           | Power Input
-| CN4      | 1          | A0       | A0-ADC       | PC5       | ADC/**UART3_RX**|          |
-|          | 2          | A1       | A1-ADC       | PC4       | ADC/**UART3_TX**|          | 
+| CN4      | 1          | A0       | A0-ADC       | PC5       | ADC/**UART3_RX**| INS     |
+|          | 2          | A1       | A1-ADC       | PC4       | ADC/**UART3_TX**| INS     | 
 |          | 3          | A2       | A2-ADC       | PC3       | ADC            |     jack?|
 |          | 4          | A3       | A3-ADC       | PC2       | ADC            |          |
-|          | 5          | A4       | A4-ADC       | PC1       | ADC/**LPUART1_TX** |          |
-|          | 6          | A5       | A5-ADC       | PC0       | ADC/**LPUART1_RX** |          |
+|          | 5          | A4       | A4-ADC       | PC1       | ADC/**LPUART1_TX** | BT-serial  |
+|          | 6          | A5       | A5-ADC       | PC0       | ADC/**LPUART1_RX** | BT-serial  |
 | CN1      | 10         |          | D15-I2C1_SCL | PB8       | I2C1_SCL       |          |
 |          | 9          |          | D14-I2C1_SDA | PB9       | I2C1_SDA       |          |
 |          | 8          | AVDD     |              |           |                |          |
@@ -59,6 +59,12 @@
 |          | 10         | (NC)     | -            ||
 |          | 11         | GND      | -            ||
 |          | 12         | 3.3V     | -            ||
+
+Connecteur UART à créer
+1. GND
+2. 5V
+3. Tx 
+4. Rx
 
 # TIMER 
 up/down counting only in 1 2 3 4 5 8 on channel 1&2
