@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/Eagletech-robotic/documentation/refs/heads/main/images/sch%C3%A9ma.drawio.png)
