@@ -1,7 +1,13 @@
 La puce série/bluetooth BLE 4.0 HM10.
 
-# harware
+# hardware
+* Vcc 5V
+* Gnd
+* TXD 9600N1 baud
+* RXD
+* STATE et BRK : NC
 
+![image](https://github.com/user-attachments/assets/96ff7b49-e259-4674-a339-c2f6b95c25b9)
 
 # Logiciel
 
@@ -18,7 +24,7 @@ error: externally-managed-environment
     python3-xyz, where xyz is the package you are trying to
     install. -> python3-ble-serial n'existe pas
     
-    If you wish to install a non-Debian-packaged Python package,
+    If you  wish to install a non-Debian-packaged Python package,
     create a virtual environment using python3 -m venv path/to/venv.
     Then use path/to/venv/bin/python and path/to/venv/bin/pip. Make
     sure you have python3-full installed.
