@@ -14,7 +14,7 @@
 |          | 2          | IOREF    |              | -         |
 |          | 3          | NRST     | STM_NRST     | NRST      | Reset          |
 |          | 4          |          |              | -         |                |
-|          | 5          |          |              | -         |                |          |   
+|          | 5          | 5V       |              | -         |                |          |   
 |          | 6          | GND      | -            |           |                |          |
 |          | 7          | GND      | -            |           |                |          |
 |          | 8          | VIN      | -            |           | Power Input
