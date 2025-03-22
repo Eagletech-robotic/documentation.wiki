@@ -24,8 +24,8 @@
 |          | 4          | A3       | A3-ADC       | PC2       | ADC            |          |
 |          | 5          | A4       | A4-ADC       | PC1       | ADC/**LPUART1_TX** | BT-serial  |
 |          | 6          | A5       | A5-ADC       | PC0       | ADC/**LPUART1_RX** | BT-serial  |
-| CN1      | 10         |          | D15-I2C1_SCL | PB8       | I2C1_SCL       | PWM         |
-|          | 9          |          | D14-I2C1_SDA | PB9       | I2C1_SDA       | PWM         |
+| CN1      | 10         |          | D15-I2C1_SCL | PB8       | I2C1_SCL/TIM16       | PWM16         |
+|          | 9          |          | D14-I2C1_SDA | PB9       | I2C1_SDA/TIM17       | PWM17         |
 |          | 8          | AVDD     |              |           |                |          |
 |          | 7          | GND      |              |           |                |          |
 |          | 6          |          | D13          | PA5       | ADC/DAC        |          |
