@@ -6,7 +6,8 @@ Il s'agit du type de moteur de la plateforme.
 
 On a donc 18 000 impulsions par tour de roue minimum (x1 ou x4 selon la configuration du compteur quadratic du STM32, on est en x4 de base).
 * on a donc 72 000 impulsions par tour de roue.
-* La route fait 6.5 cm rayon ?
+* La roue fait 6.6 cm rayon
+* L'entraxe est de 33 cm 
 
 Avec un delta_t de 6 ms, on a 1100 impulsions à chaque lecture (mesure sur la machine).
 
