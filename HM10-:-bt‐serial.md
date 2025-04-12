@@ -1,6 +1,6 @@
 La puce série/bluetooth BLE 4.0 HM10.
 
-# hardware
+# Hardware
 * Vcc 5V
 * Gnd
 * TXD 9600N1 baud
@@ -12,10 +12,13 @@ La puce série/bluetooth BLE 4.0 HM10.
 # Logiciel
 
 Il y a plein de clone avec plus ou moins un support complet.
+
 Contrairement au HM05 qui BT 2.0 et créait un vrai lien série, le BLE ne gère que l'échange de "registre" par paquet de 20 octets.
 ble-serial en permet de créer une lisaison série virtuelle.
 
 ____ 
+
+```
 $ pip install ble-serial
 error: externally-managed-environment
 
@@ -34,7 +37,8 @@ error: externally-managed-environment
     virtual environment for you. Make sure you have pipx installed.
     
     See /usr/share/doc/python3.11/README.venv for more information.
-    
+```
+```    
 sudo apt install python3-full
 python3 -m venv ./venv
 ./venv/bin/pip install ble-serial
@@ -42,3 +46,4 @@ python3 -m venv ./venv
 ./venv/bin/ble-scan  -d <MAC>
 ./venv/bin/ble-serial -d 68:5E:1C:26:76:7C
  /tmp/ttyBLE -> /dev/pts/3
+```
