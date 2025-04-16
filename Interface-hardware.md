@@ -28,11 +28,11 @@
 |          | 9          |          | D14-I2C1_SDA | PB9       | I2C1_SDA/TIM17       | PWM17         |
 |          | 8          | AVDD     |              |           |                |          |
 |          | 7          | GND      |              |           |                |          |
-|          | 6          |          | D13          | PA5       | ADC/DAC        |          |
+|          | 6          |          | D13          | PA5       | ADC/DAC TIM2_CH1 | PWM1?         |
 |          | 5          |          | D12          | PA6       | TIM3_CH1       | encoder2_1
 |          | 4          |          | D11          | PA7       | TIM3_CH2       | encoder2_2
 |          | 3          |          | D10          | PA2       | TIM2_CH3       | PWM2
-|          | 2          |          | D9           | PA15      | TIM2_CH1       | PWM1
+|          | 2          |          | D9           | PA15      | JTDI (reset à 1) TIM2_CH1 | PWM1
 |          | 1          |          | D8           | PB2       | output         | sens moteur1
 | CN3      | 8          |          | D7           | PA4       | output         | sens moteur2
 |          | 7          |          | D6           | PB1       |                |          |
