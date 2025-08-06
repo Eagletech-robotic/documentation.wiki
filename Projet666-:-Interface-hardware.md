@@ -69,4 +69,5 @@
 
 # Besoins
 
-On a les 2 TOF (2 I2C), 4 servos (4 PWMs), la IMU 2 I2C, l'UART pour le modem, les 2 PWM pour les moteurs.
+On a les 2 TOF (2 I2C), 4 servos (4 PWMs), la IMU (I2C), l'UART pour le modem, les 2 PWM + 2 sens pour les moteurs. L'ADC pour mesurer la tension de la batterie.
+Une led de statue ?
