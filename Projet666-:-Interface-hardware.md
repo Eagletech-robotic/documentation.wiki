@@ -34,8 +34,8 @@
 |  31   | PC6      |
 |  32   | PC7      |
 |  33   | PC8      |
-|  34   | PC9      |
-|  35   | PA8      |
+|  34   | PC9      |I2C3_SDA|
+|  35   | PA8      |I2C3_SCL|
 |  36   | PA9      |
 |  37   | PA10     |
 |  38   | PA11     |
@@ -55,10 +55,10 @@
 |  52   | PB6      |TIM4_CH1|ENCODER2_1|
 |  53   | PB7      |TIM4_CH2|ENCODER2_2|
 |  54   | BOOT0    |
-|  55   | PB8      |
-|  56   | PB9      |
+|  55   | PB8      |I2C1_SCL|
+|  56   | PB9      |I2C1_SDA|
 |  57   | VSS      |
-|  58   | VDD      |
+|  58   | VDDI     |
 |  59   | PC0      |
 |  60   | PC1      |
 |  61   | PC2      |
