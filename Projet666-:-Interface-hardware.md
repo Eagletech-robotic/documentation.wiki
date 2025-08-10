@@ -1,4 +1,33 @@
 
+|Pin | STM32 function | robot
+|-- | -- | --
+|PA0 | TIM2_CH1 | PWM1 moteur
+|PA1 | TIM2_CH2 | PWM2 moteur
+|PA2 | TIM15_CH1 | Servo 1
+|PA3 | TIM15_CH2 | Servo 2
+|PC8 | TIM8_CH3 | Servo 3
+|PC9 | TIM8_CH4 | Servo 4
+|PA6 | TIM3_CH1 | ENC1_A
+|PA7 | TIM3_CH2 | ENC1_B
+|PB6 | TIM4_CH1 | ENC2_A
+|PB7 | TIM4_CH2 | ENC2_B
+|PB8 | I2C1_SCL (AF4) | VL53#1/IMU SCL
+|PB9 | I2C1_SDA (AF4) | VL53#1/IMU SDA
+|PB10 | I2C2_SCL (AF4) | VL53#2 SCL
+|PB11 | I2C2_SDA (AF4) | VL53#2 SDA
+|PC10 | USART3_TX (AF7) | Modem TX
+|PC11 | USART3_RX (AF7) | Modem RX
+|PB3 | SPI1_SCK (AF5) | LED RGB bus1 SCK
+|PB5 | SPI1_MOSI (AF5) | LED RGB bus1 MOSI
+|PB13 | SPI2_SCK (AF5) | LED RGB bus2 SCK
+|PB15 | SPI2_MOSI (AF5) | LED RGB bus2 MOSI
+|PA5 | ADC12_INP19 | Batterie
+|PB2 | BOOT0 | BOOT0 (strap)
+|NRST | — | Reset
+|PA13 | SWDIO | Debug
+|PA14 | SWCLK | Debug
+
+
 |   n   | Pin name | STM32 function | robot |
 |-------|----------|----------|----------|
 |   1   | VBAT     |||
@@ -10,8 +39,8 @@
 |   7   | NRST     |
 |   8   | VSSA     |
 |   9   | VDDA     |
-|  10   | PA0      |TIM5_CH1|PWM1|
-|  11   | PA1      |TIM5_CH2|PWM2|
+|  10   | PA0      |TIM2_CH1|PWM1|
+|  11   | PA1      |TIM2_CH2|PWM2|
 |  12   | PA2      |
 |  13   | PA3      |
 |  14   | PA4      |
@@ -204,4 +233,3 @@ servo0 à 3 : TIM5
 | **PC3** | – | – | – | – | – | – | – | – | – | CH1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | IN13 | IN13 |
 | VSSA | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | VDDA | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
-
