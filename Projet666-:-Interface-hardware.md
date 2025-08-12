@@ -27,8 +27,8 @@
 | 25 | PB1      |                |       |
 | 26 | PB2      |                |       |
 | 27 | PB10     | I2C2_SCL       | I2C2_SCL (VL53Lx-A) |
-| 28 | PB11     | I2C2_SDA       | I2C2_SDA (VL53Lx-A) |
-| 29 | PB12     |                |       |
+| 28 | PB12     | I2C2_SDA       | I2C2_SDA (VL53Lx-A) |
+| 29 |      |                |       |
 | 30 | PB13     | SPI2_SCK       | RGB_SPI2_SCK |
 | 31 | VSS      |                |       |
 | 32 | VDD      |                |       |
