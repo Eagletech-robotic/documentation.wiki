@@ -1,3 +1,52 @@
+| n  | Pin name | STM32 function | Robot |
+|----|----------|----------------|-------|
+| 1  | VBAT     |                |       |
+| 2  | PC13     |                |       |
+| 3  | PC14     |                |       |
+| 4  | PC15     |                |       |
+| 5  | PH0      |                |       |
+| 6  | PH1      |                |       |
+| 7  | NRST     | NRST           | RESET |
+| 8  | PC0      |                |       |
+| 9  | PC1      |                |       |
+| 10 | PC2      |                |       |
+| 11 | PC3      |                |       |
+| 12 | VSSA     |                |       |
+| 13 | VDDA     |                |       |
+| 14 | PA0      | TIM2_CH1       | PWM_M1 |
+| 15 | PA1      | TIM2_CH2       | PWM_M2 |
+| 16 | PA2      | TIM15_CH1      | SERVO1 |
+| 17 | PA3      | TIM15_CH2      | SERVO2 |
+| 18 | PA4      |                |       |
+| 19 | PA5      | ADC1_INP       | BAT_VSENSE |
+| 20 | PA6      | TIM3_CH1       | ENC1_A |
+| 21 | PA7      | TIM3_CH2       | ENC1_B |
+| 22 | VSS      |                |       |
+| 23 | VDD      |                |       |
+| 24 | PB0      |                |       |
+| 25 | PB1      |                |       |
+| 26 | PB2      |                |       |
+| 27 | PB10     | I2C2_SCL       | I2C2_SCL (VL53Lx-A) |
+| 28 | PB11     | I2C2_SDA       | I2C2_SDA (VL53Lx-A) |
+| 29 | PB12     |                |       |
+| 30 | PB13     | SPI2_SCK       | RGB_SPI2_SCK |
+| 31 | VSS      |                |       |
+| 32 | VDD      |                |       |
+| 33 | PB14     | TIM12_CH1      | SERVO4 |
+| 34 | PB15     | SPI2_MOSI      | RGB_SPI2_MOSI |
+| 35 | PC6      | TIM8_CH1       | ENC2_A |
+| 36 | PC7      | TIM8_CH2       | ENC2_B |
+| 37 | PC8      | TIM8_CH3       | SERVO3 |
+| 38 | PC9      | I2C3_SDA       | I2C3_SDA (VL53Lx-B) |
+| 39 | PA8      | I2C3_SCL       | I2C3_SCL (VL53Lx-B) |
+| 40 | PA9      |                |       |
+| 41 | PA10     |                |       |
+| 42 | PA11     |                |       |
+| 43 | PA12     |                |       |
+| 44 | PA13     | SWDIO          | SWDIO  |
+| 45 | VSS      |                |       |
+| 46 | VDD      |                |
+
 
 |Pin | STM32 function | robot
 |-- | -- | --
