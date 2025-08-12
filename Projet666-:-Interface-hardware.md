@@ -36,10 +36,10 @@
 | 34 | PB15     | SPI2_MOSI      | RGB_SPI2_MOSI |
 | 35 | PC6      | TIM8_CH1       | ENC2_A |
 | 36 | PC7      | TIM8_CH2       | ENC2_B |
-| 37 | PC8      | TIM8_CH3       | SERVO3 |
+| 37 | PC8      |        |  |
 | 38 | PC9      | I2C3_SDA       | I2C3_SDA (VL53Lx-B) |
 | 39 | PA8      | I2C3_SCL       | I2C3_SCL (VL53Lx-B) |
-| 40 | PA9      |                |       |
+| 40 | PA9      |  TIM1_CH2   | SERVO3        
 | 41 | PA10     |                |       |
 | 42 | PA11     |                |       |
 | 43 | PA12     |                |       |
