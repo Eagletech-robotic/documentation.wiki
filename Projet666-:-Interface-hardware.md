@@ -46,7 +46,24 @@
 | 44 | PA13     | SWDIO          | SWDIO  |
 | 45 | VSS      |                |       |
 | 46 | VDD      |                |
-
+| 47 | PB10     | I2C2_SCL               | I2C2_SCL (VL53Lx-A)                     |
+| 48 | PB9      | (disponible)           | Libre / GPIO                            |
+| 49 | PA14     | SWCLK                  | SWCLK                                    |
+| 50 | PA15     | (disponible)           | Libre / GPIO (réservé debug si besoin)  |
+| 51 | PC10     | (disponible)           | Libre / SPI3_SCK possible               |
+| 52 | PC11     | (disponible)           | Libre / SPI3_MISO possible              |
+| 53 | PC12     | (disponible)           | Libre / SPI3_MOSI possible              |
+| 54 | PD2      | (disponible)           | Libre (UART5_RX/SDMMC_CMD possibles)    |
+| 55 | PB3      | TRACESWO (alt. SPI1_SCK)| SWO (trace) / Libre                     |
+| 56 | PB4      | (alt. NJTRST)          | Libre / SPI1_MISO possible              |
+| 57 | PB5      | (disponible)           | Libre / SPI1_MOSI possible              |
+| 58 | PB6      | I2C1_SCL               | I2C1_SCL (IMU)                           |
+| 59 | PB7      | I2C1_SDA               | I2C1_SDA (IMU)                           |
+| 60 | BOOT0    | BOOT0                  | Sélection boot                           |
+| 61 | PB8      | (disponible)           | Libre / GPIO (WKUP5 possible)           |
+| 62 | VCAP     | VCAP (1.1 V)           | Capacité core (~2.2–4.7 µF)             |
+| 63 | VSS      | GND                    | Masse                                    |
+| 64 | VDD      | 3V3                    | Alimentation           
 
 |Pin | STM32 function | robot
 |-- | -- | --
