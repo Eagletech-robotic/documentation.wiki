@@ -40,7 +40,7 @@
 | 38 | PC9      | I2C3_SDA       | I2C3_SDA (VL53Lx-B) |
 | 39 | PA8      | I2C3_SCL       | I2C3_SCL (VL53Lx-B) |
 | 40 | PA9      |  TIM1_CH2   | SERVO3        
-| 41 | PA10     |                |       |
+| 41 | PA10     | USART1_RX      |  USART1_RX      |
 | 42 | PA11     |                |       |
 | 43 | PA12     |                |       |
 | 44 | PA13     | SWDIO          | SWDIO  |
@@ -50,17 +50,17 @@
 | 48 | PB9      | (disponible)           | Libre / GPIO                            |
 | 49 | PA14     | SWCLK                  | SWCLK                                    |
 | 50 | PA15     | (disponible)           | Libre / GPIO (réservé debug si besoin)  |
-| 51 | PC10     | (disponible)           | Libre / SPI3_SCK possible               |
-| 52 | PC11     | (disponible)           | Libre / SPI3_MISO possible              |
+| 51 | PC10     | USART3_TX          | MODEM_TX               |
+| 52 | PC11     | USART3_RX           | MODEM_RX              |
 | 53 | PC12     | (disponible)           | Libre / SPI3_MOSI possible              |
 | 54 | PD2      | (disponible)           | Libre (UART5_RX/SDMMC_CMD possibles)    |
 | 55 | PB3      | TRACESWO (alt. SPI1_SCK)| SWO (trace) / Libre                     |
 | 56 | PB4      | (alt. NJTRST)          | Libre / SPI1_MISO possible              |
 | 57 | PB5      | (disponible)           | Libre / SPI1_MOSI possible              |
-| 58 | PB6      | I2C1_SCL               | I2C1_SCL (IMU)                           |
-| 59 | PB7      | I2C1_SDA               | I2C1_SDA (IMU)                           |
+| 58 | PB6      | USART1_TX               | USART1_TX                           |
+| 59 | PB7      | I2C1_SDA               | IMU_SDA                           |
 | 60 | BOOT0    | BOOT0                  | Sélection boot                           |
-| 61 | PB8      | (disponible)           | Libre / GPIO (WKUP5 possible)           |
+| 61 | PB8      | I2C1_SCL           | IMU_SCL           |
 | 62 | VCAP     | VCAP (1.1 V)           | Capacité core (~2.2–4.7 µF)             |
 | 63 | VSS      | GND                    | Masse                                    |
 | 64 | VDD      | 3V3                    | Alimentation           
