@@ -8,8 +8,8 @@
 | 6  | PH1      |                |       |
 | 7  | NRST     | NRST           | RESET |
 | 8  | PC0      |                |       |
-| 9  | PC1      |                |       |
-| 10 | PC2      | GPIO_output    | SENS1      |
+| 9  | PC1      | GPIO_output               | SENS1      |
+| 10 | PC2      | TIM17_CH1    | SERVO6?      |
 | 11 | PC3      | GPIO_output    | SENS2      |
 | 12 | VSSA     |                |       |
 | 13 | VDDA     |                |       |
@@ -41,7 +41,7 @@
 | 39 | PA8      | I2C3_SCL       | I2C3_SCL (VL53Lx-B) |
 | 40 | PA9      |  TIM1_CH2   | SERVO3        
 | 41 | PA10     | USART1_RX      |  USART1_RX      |
-| 42 | PA11     |                |       |
+| 42 | PA11     | TIM1_CH4               |  SERVO5?     |
 | 43 | PA12     |                |       |
 | 44 | PA13     | SWDIO          | SWDIO  |
 | 45 | VSS      |                |       |
