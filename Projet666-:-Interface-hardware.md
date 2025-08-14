@@ -1,3 +1,5 @@
+reste à placer sens1 sens2 
+
 | n  | Pin name | STM32 function | Robot |
 |----|----------|----------------|-------|
 | 1  | VBAT     |                |       |
@@ -9,8 +11,8 @@
 | 7  | NRST     | NRST           | RESET |
 | 8  | PC0      |                |       |
 | 9  | PC1      |                |       |
-| 10 | PC2      |                |       |
-| 11 | PC3      |                |       |
+| 10 | PC2      | GPIO_output    | SENS1      |
+| 11 | PC3      | GPIO_output    | SENS2      |
 | 12 | VSSA     |                |       |
 | 13 | VDDA     |                |       |
 | 14 | PA0      | TIM2_CH1       | PWM_M1 |
