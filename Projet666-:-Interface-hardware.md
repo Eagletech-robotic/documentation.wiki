@@ -1,5 +1,3 @@
-reste à placer sens1 sens2 
-
 | n  | Pin name | STM32 function | Robot |
 |----|----------|----------------|-------|
 | 1  | VBAT     |                |       |
