@@ -29,11 +29,11 @@
 | 27 | PB10     | I2C2_SCL       | I2C2_SCL (VL53Lx-A) |
 | 28 | PB12     | I2C2_SDA       | I2C2_SDA (VL53Lx-A) |
 | 29 |      |                |       |
-| 30 | PB13     | SPI2_SCK       | RGB_SPI2_SCK |
+| 30 | PB13     | SPI2_SCK       | RGB_SCK |
 | 31 | VSS      |                |       |
 | 32 | VDD      |                |       |
 | 33 | PB14     | TIM12_CH1      | SERVO4 |
-| 34 | PB15     | SPI2_MOSI      | RGB_SPI2_MOSI |
+| 34 | PB15     | SPI2_MOSI      | RGB_MOSI |
 | 35 | PC6      | TIM8_CH1       | ENC2_A |
 | 36 | PC7      | TIM8_CH2       | ENC2_B |
 | 37 | PC8      |        |  |
